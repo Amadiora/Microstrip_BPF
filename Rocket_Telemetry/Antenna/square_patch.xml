@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<ContinuousStructure CoordSystem="0">
+    <RectilinearGrid DeltaUnit="0.001" CoordSystem="0">
+        <XLines Qty="32">-125,-115.833333333333,-106.666666666667,-97.5,-88.3333333333333,-79.1666666666667,-70,-62.7799888940972,-57.6228381041667,-52.9385809479167,-47.5358595154784,-40.7288570560311,-32.1525713706874,-23.5762856853437,-15,-5.84837245641872,3.30325508716258,12.4548826307439,21.6065101743252,30.7581377179065,39.9097652614877,47.1734168564388,52.9385809479167,57.6228381041667,62.7799888940972,70,79.1666666666667,88.3333333333333,97.5,106.666666666667,115.833333333333,125</XLines>
+        <YLines Qty="31">-125,-115.714285714286,-106.428571428571,-97.1428571428571,-87.8571428571429,-78.5714285714286,-69.2857142857143,-60,-51.5258222274306,-45.4728381041667,-40.7885809479167,-34.9799994200892,-27.6616452831489,-18.4410968554326,-9.22054842771632,0,9.22054842771632,18.4410968554326,27.6616452831489,34.9799994200892,40.7885809479167,45.4728381041667,51.5258222274306,60,69.2857142857143,78.5714285714286,87.8571428571429,97.1428571428571,106.428571428571,115.714285714286,125</YLines>
+        <ZLines Qty="27">-60,-50.9570258348429,-41.9140516696857,-32.8710775045286,-23.8281033393714,-14.7851291742142,-8.22160716403147,-3.45770754523775,0,2.6,5.2,7.8,10.4,13.7167503464475,18.2864444296956,24.5823973454281,33.2567248594801,41.9310523735321,50.6053798875841,59.2797074016361,67.954034915688,76.62836242974,85.302689943792,93.977017457844,102.651344971896,111.325672485948,120</ZLines>
+    </RectilinearGrid>
+    <BackgroundMaterial Epsilon="1" Mue="1" Kappa="0" Sigma="0" />
+    <ParameterSet />
+    <Properties>
+        <Metal ID="0" Name="patch">
+            <FillColor R="103" G="198" B="105" a="255" />
+            <EdgeColor R="103" G="198" B="105" a="255" />
+            <Primitives>
+                <Box Priority="10">
+                    <Transformation />
+                    <P1 X="-5.450000e+01" Y="-4.235000e+01" Z="1.040000e+01" />
+                    <P2 X="5.450000e+01" Y="4.235000e+01" Z="1.040000e+01" />
+                </Box>
+            </Primitives>
+        </Metal>
+        <Material ID="1" Name="substrate" Isotropy="1">
+            <FillColor R="115" G="81" B="255" a="123" />
+            <EdgeColor R="115" G="81" B="255" a="123" />
+            <Primitives>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-7.000000e+01" Y="-6.000000e+01" Z="0.000000e+00" />
+                    <P2 X="7.000000e+01" Y="6.000000e+01" Z="1.040000e+01" />
+                </Box>
+            </Primitives>
+            <Property Epsilon="4.000000e+00,1.000000e+00,1.000000e+00" Mue="1.000000e+00,1.000000e+00,1.000000e+00" Kappa="5.451985e-04,0.000000e+00,0.000000e+00" Sigma="0.000000e+00,0.000000e+00,0.000000e+00" Density="0.000000e+00" />
+            <Weight Epsilon="1.000000e+00,1.000000e+00,1.000000e+00" Mue="1.000000e+00,1.000000e+00,1.000000e+00" Kappa="1.000000e+00,1.000000e+00,1.000000e+00" Sigma="1.000000e+00,1.000000e+00,1.000000e+00" Density="1.000000e+00" />
+        </Material>
+        <Metal ID="2" Name="gnd">
+            <FillColor R="74" G="236" B="41" a="255" />
+            <EdgeColor R="74" G="236" B="41" a="255" />
+            <Primitives>
+                <Box Priority="10">
+                    <Transformation />
+                    <P1 X="-7.000000e+01" Y="-6.000000e+01" Z="0.000000e+00" />
+                    <P2 X="7.000000e+01" Y="6.000000e+01" Z="0.000000e+00" />
+                </Box>
+            </Primitives>
+        </Metal>
+        <LumpedElement ID="3" Name="port_resist_1" Direction="2" Caps="1" R="5.000000e+01" LEtype="0.000000e+00">
+            <FillColor R="205" G="186" B="171" a="255" />
+            <EdgeColor R="205" G="186" B="171" a="255" />
+            <Primitives>
+                <Box Priority="5">
+                    <Transformation />
+                    <P1 X="-1.500000e+01" Y="0.000000e+00" Z="0.000000e+00" />
+                    <P2 X="-1.500000e+01" Y="0.000000e+00" Z="1.040000e+01" />
+                </Box>
+            </Primitives>
+        </LumpedElement>
+        <Excitation ID="4" Name="port_excite_1" Number="0" Enabled="1" Frequency="0.000000e+00" Delay="0.000000e+00" Type="0" Excite="0.000000e+00,0.000000e+00,-1.000000e+00" PropDir="0.000000e+00,0.000000e+00,0.000000e+00">
+            <FillColor R="242" G="251" B="227" a="255" />
+            <EdgeColor R="242" G="251" B="227" a="255" />
+            <Primitives>
+                <Box Priority="5">
+                    <Transformation />
+                    <P1 X="-1.500000e+01" Y="0.000000e+00" Z="0.000000e+00" />
+                    <P2 X="-1.500000e+01" Y="0.000000e+00" Z="1.040000e+01" />
+                </Box>
+            </Primitives>
+            <Weight X="1.000000e+00" Y="1.000000e+00" Z="1.000000e+00" />
+        </Excitation>
+        <ProbeBox ID="5" Name="port_ut_1" Visible="0" Number="0" Type="0" Weight="-1" NormDir="-1" StartTime="0" StopTime="0">
+            <FillColor R="70" G="124" B="194" a="255" />
+            <EdgeColor R="70" G="124" B="194" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.500000e+01" Y="0.000000e+00" Z="0.000000e+00" />
+                    <P2 X="-1.500000e+01" Y="0.000000e+00" Z="1.040000e+01" />
+                </Box>
+            </Primitives>
+        </ProbeBox>
+        <ProbeBox ID="6" Name="port_it_1" Visible="0" Number="0" Type="1" Weight="1" NormDir="2" StartTime="0" StopTime="0">
+            <FillColor R="84" G="248" B="27" a="255" />
+            <EdgeColor R="84" G="248" B="27" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.500000e+01" Y="0.000000e+00" Z="5.200000e+00" />
+                    <P2 X="-1.500000e+01" Y="0.000000e+00" Z="5.200000e+00" />
+                </Box>
+            </Primitives>
+        </ProbeBox>
+        <DumpBox ID="7" Name="nf2ff_E" Visible="0" Number="0" Type="0" Weight="1" NormDir="-1" StartTime="0" StopTime="0" DumpType="0" DumpMode="1" FileType="1" MultiGridLevel="0">
+            <FillColor R="232" G="231" B="141" a="255" />
+            <EdgeColor R="232" G="231" B="141" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="-1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="-1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="-4.191405e+01" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="1.026513e+02" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+            </Primitives>
+        </DumpBox>
+        <DumpBox ID="8" Name="nf2ff_H" Visible="0" Number="0" Type="0" Weight="1" NormDir="-1" StartTime="0" StopTime="0" DumpType="1" DumpMode="1" FileType="1" MultiGridLevel="0">
+            <FillColor R="118" G="90" B="46" a="255" />
+            <EdgeColor R="118" G="90" B="46" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="-1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="-1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="-4.191405e+01" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="-4.191405e+01" />
+                </Box>
+                <Box Priority="0">
+                    <Transformation />
+                    <P1 X="-1.066667e+02" Y="-1.064286e+02" Z="1.026513e+02" />
+                    <P2 X="1.066667e+02" Y="1.064286e+02" Z="1.026513e+02" />
+                </Box>
+            </Primitives>
+        </DumpBox>
+    </Properties>
+</ContinuousStructure>
