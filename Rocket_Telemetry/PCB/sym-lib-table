@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "L4C_Telemetry_Lib")(type "KiCad")(uri "${KIPRJMOD}/L4C_Telemetry_Lib.kicad_sym")(options "")(descr ""))
+)
